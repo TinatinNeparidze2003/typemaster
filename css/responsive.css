@@ -1,0 +1,125 @@
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px){
+    .d-head{
+        width: 768px;
+    }
+    .text{
+        width:339px ;
+    }
+    .kveda-text{
+        font-weight: 500;
+        font-size: 1rem;
+        width: 339px;
+    }
+    .tablet{
+        display: flex;
+        align-items: center;
+        margin-top: -250px;
+        margin-right: -24px;
+      
+    }
+    .kbd-mobile{
+        display: none;
+    }
+    .img-color-kbd{
+        display: none;
+    }
+    .img-kbd{
+        display: none;
+    }
+    .images-kbd-tablets{
+        display: flex;
+        justify-content: space-around;
+        padding-top: 41px;
+    }
+    
+    
+    .main-containers{
+        display: flex;
+        justify-content:center;
+        padding-left: 25px;
+        margin-left: 15px;
+    }
+    .icon-text{
+        font-size: 1.25rem;
+        
+        
+    }
+    .section-div{
+        display: flex;
+        flex-wrap: wrap;
+       
+    }
+    .item{
+        width: 50%;
+    }
+    
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+    .images-kbd-tablets{
+        display: none;
+    }
+    
+    .d-head{
+        width: 1440px;
+    }
+    .wrapper{
+        padding-top:64px ;
+        padding-left: 100px;
+        padding-right:100px;
+    }
+    .text h1{
+        font-size: 3.5rem;
+        line-height:56px ;
+    }
+    .tablet-keyboard{
+        display: none;
+    }
+    .desktop{
+        display: flex;
+    }
+    .span-btn{
+      margin-top:  -10px;
+    }
+    .button{
+        padding-bottom: -50px;
+    }
+    .desktop{
+        display: flex;
+        align-items: center;
+        margin-top: -340px;
+        margin-right: -24px;
+    }
+    .images-kbd-desktop{
+        display: flex;
+        padding-left: 60px;
+        
+       
+    }
+    .img-kbd-desktop{
+        padding-left: 60px;
+    }
+    .paragraf{
+        font-size: 1rem;
+
+
+        
+    }
+    .d-flex{
+        display: flex;
+        flex-direction: column;
+        text-align: right;
+        text-align: justify;
+    }
+    /*h2{
+        text-align: justify;
+    }*/
+    
+    .section-div{
+        flex-wrap: nowrap;
+    }
+   
+
+}
